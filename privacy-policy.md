@@ -32,4 +32,4 @@ If this policy changes, the new version will be on this page, with a new date at
 
 ## Contact
 
-Questions: [your contact email]
+Questions: freebooterlabs@gmail.com
